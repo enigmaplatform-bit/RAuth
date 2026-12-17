@@ -1,0 +1,6 @@
+{
+  "name": "Rauth",
+  "description": "Rauth — a video, live-streaming, and social platform, combining short-form scrollable video, live broadcasting, and long-form content in one application.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

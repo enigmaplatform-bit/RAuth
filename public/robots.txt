@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /studio
+Disallow: /messages
+Disallow: /notifications
+Disallow: /bookmarks
+Disallow: /login
+Disallow: /signup
+
+Sitemap: https://rauth.tv/sitemap.xml
